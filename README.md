@@ -7,10 +7,10 @@ Two custom variants of 0 Dark for Fish and Kevin. The downloads contain only run
 - [Fish — Windows updater](https://github.com/EXpoZuR/runelite-resource-packs/raw/refs/heads/main/FishUpdater.exe)
 - [Kevin — Windows updater](https://github.com/EXpoZuR/runelite-resource-packs/raw/refs/heads/main/KevinUpdater.exe)
 
-1. Close RuneLite and open your updater.
+1. Open your updater. If RuneLite is running, turn the Resource Packs plugin off first, then confirm the manual update prompt.
 2. Confirm or choose your existing custom resource pack folder (the folder with `pack.properties`).
 3. Click **Update now**. Your RuneLite settings and the folder name stay unchanged.
-4. Reopen RuneLite. The updater keeps a timestamped backup beside the original pack folder.
+4. Turn the Resource Packs plugin back on (or reopen RuneLite). The updater keeps a timestamped backup beside the original pack folder.
 
 **Optional automatic updates:** Enable the checkbox in the updater to check GitHub every 30 minutes while you're signed in. It waits until RuneLite (and other Java processes, as a precaution) are closed to install. Uncheck it at any time. No admin access or GitHub account is needed.
 
